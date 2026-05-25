@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+openpyxl
+numpy
+faiss-cpu
+scikit-learn
+sentence-transformers
+python-dotenv
+openai
